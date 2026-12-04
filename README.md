@@ -24,8 +24,6 @@ I'm passionate about Robotics, Artificial Intelligence, and Machine Learning, an
 
 # Hi, I'm Godrick Narman 👋
 
-**Computer Technology graduate · Aspiring ML/AI Engineer**
-
 </div>
 
 I'm working toward a career in **Machine Learning and AI engineering**. My interest in the field started with how software can learn from data and interact with the physical world, which is also what draws me to **Robotics**.
